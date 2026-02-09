@@ -1,0 +1,11 @@
+version: "1.0"
+description: "Weight sensor component for bird feeder system"
+dependencies:
+  driver:
+    version: "*"
+  adc_common:
+    version: "*"
+  nvs_flash:
+    version: "*"
+  esp_timer:
+    version: "*"
